@@ -65,7 +65,7 @@
 <td width="50%" valign="top">
   <strong>🎙️ <a href="https://github.com/o-gunja-labs/meet-transcriber">meet-transcriber</a></strong> <sub>· флагман · десктоп</sub><br/>
   <sub>Локальная расшифровка встреч с разделением на спикеров · Windows · faster-whisper + pyannote · итоги и вопросы через Claude Code / Codex</sub><br/><br/>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=flat-square&labelColor=161b22" /> <img alt="stars" src="https://img.shields.io/badge/%E2%98%85%204-f5a623?style=flat-square&labelColor=161b22" /><br/><sub><code>#meeting-notes</code> <code>#russian</code> <code>#speaker-diarization</code> <code>#tauri</code></sub>
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-dea584?style=flat-square&labelColor=161b22" /> <img alt="stars" src="https://img.shields.io/badge/%E2%98%85%204-f5a623?style=flat-square&labelColor=161b22" /><br/><sub><code>#meeting-notes</code> <code>#russian</code> <code>#speaker-diarization</code> <code>#tauri</code></sub>
 </td>
 <td width="50%" valign="top">
   <strong>✍️ <a href="https://github.com/o-gunja-labs/claude-custom-output-style">claude-custom-output-style</a></strong> <sub>· промпт · стиль</sub><br/>
