@@ -23,7 +23,7 @@
   <!-- Left section header -->
   <circle cx="28" cy="28" r="4" fill="#15803d" class="beat"/>
   <text x="40" y="32" class="mono" font-size="12" font-weight="700" fill="#2b251e" letter-spacing="0.8">ПУЛЬС МАСТЕРСКОЙ</text>
-  <text x="396" y="32" text-anchor="end" class="mono" font-size="10.5" fill="#6e6558">auto-sync · 25.12.2026</text>
+  <text x="396" y="32" text-anchor="end" class="mono" font-size="10.5" fill="#6e6558">auto-sync · 26.12.2026</text>
 
   <!-- 2x2 metric tiles on left -->
   <!-- Tile 1: Projects -->
